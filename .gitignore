@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+
+# Ollama models
+.ollama/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

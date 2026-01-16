@@ -1,0 +1,67 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Debate Room</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <h1 class="app-title">🤖 AI Debate Room</h1>
+
+    <div class="top-controls">
+      <button id="themeToggle" title="Toggle Theme">🌗</button>
+      <button id="soundToggle" title="Sound On/Off">🔊</button>
+    </div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+      <!-- SEARCH -->
+      <div class="search-row">
+        <input id="topicInput" placeholder="Enter debate topic..." />
+        <button id="startDebateBtn">Start Debate</button>
+        <button id="pauseResumeBtn">⏸ Pause</button>
+      </div>
+
+      <!-- BIG TOPIC -->
+      <h2 id="debateTitle"></h2>
+      <p id="status"></p>
+
+      <!-- DEBATE GRID -->
+      <div class="debate-grid">
+
+        <div class="card pro">
+          <h2>🟥 PRO</h2>
+          <div id="proBox"></div>
+        </div>
+
+        <div class="card judge">
+          <h2>⚖️ JUDGE</h2>
+          <div id="judgeVerdict"></div>
+          <div id="judgeBox"></div>
+        </div>
+
+        <div class="card con">
+          <h2>🟦 CON</h2>
+          <div id="conBox"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

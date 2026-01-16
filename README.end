@@ -1,0 +1,59 @@
+# 🧠 AI Debate Room
+
+AI Debate Room is a multi-agent AI application where two AI agents (PRO and CON) debate on a given topic, and a neutral JUDGE agent evaluates the arguments to declare a winner.  
+The debate is delivered with real-time text rendering and voice narration for an engaging user experience.
+
+---
+
+## 🚀 Features
+
+- 🔴 PRO vs 🔵 CON AI debate on any user-defined topic
+- ⚖️ Neutral JUDGE evaluates arguments and declares a winner
+- 🔊 Real-time voice narration using Web Speech API
+- ⏸️ Pause / Resume debate functionality
+- 🔈 Sound ON / OFF toggle
+- 🌗 Light / Dark theme toggle
+- 🧠 Clean, lightweight architecture optimized for low-RAM systems
+- 📜 Clear backend logs for PRO / CON / JUDGE readiness
+
+---
+
+## 🧩 Tech Stack
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+- Web Speech API (Text-to-Speech)
+
+**Backend**
+- Python
+- Django
+- REST API
+
+**AI / GenAI**
+- Ollama (Local LLM)
+- phi3:mini model
+- Prompt Engineering
+- Multi-Agent AI Architecture
+
+---
+
+## 🏗️ Architecture Overview
+
+
+Frontend (Browser)
+|
+| REST API
+v
+Backend (Django)
+|
+v
+Ollama (Local LLM)
+
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py runserver
+

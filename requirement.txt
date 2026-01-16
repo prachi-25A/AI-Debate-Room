@@ -1,0 +1,9 @@
+Django
+
+LangChain
+
+LangGraph
+
+python-dotenv
+
+LLM SDK (OpenAI / DeepSeek)
